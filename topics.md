@@ -69,3 +69,4 @@
 - [x] 캔바 AI 무료 — 무료 횟수와 차감 기준, 프로와 차이 (ai-automation) [검색어: 캔바 ai 무료] → canva-ai-free.md (발행일 2026-11-28)
 - [x] 런웨이 가격 — 요금제별 크레딧과 영상 몇 초 만들 수 있나 (ai-video) [검색어: 런웨이 가격] → runway-ai-pricing.md (발행일 2026-11-29)
 - [x] 챗GPT 요금제 — 무료·고·플러스·프로 가격과 차이 (ai-automation) [검색어: 챗gpt 요금제] → chatgpt-pricing-plans.md (발행일 2026-11-30)
+- [x] AI 이모티콘 만들기 — 카카오톡 제안 가능 여부와 프롬프트 예시 (ai-side-income) [검색어: ai 이모티콘 만들기] → ai-emoticon-making.md (발행일 2026-12-01)
