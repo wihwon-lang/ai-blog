@@ -72,3 +72,4 @@
 - [x] AI 이모티콘 만들기 — 카카오톡 제안 가능 여부와 프롬프트 예시 (ai-side-income) [검색어: ai 이모티콘 만들기] → ai-emoticon-making.md (발행일 2026-12-01)
 - [x] 감마 AI 무료 — 400크레딧으로 PPT 몇 개 만들 수 있나 (ai-automation) [검색어: 감마 ai 무료] → gamma-ai-free.md (발행일 2026-12-02)
 - [x] 나노바나나 무료 횟수 — 하루 몇 장인지, 한도 확인과 초기화 시간 (ai-image) [검색어: 나노바나나 무료 횟수] → nano-banana-free-limit.md (발행일 2026-12-03)
+- [x] 타입캐스트 무료 — 3,000크레딧으로 되는 것과 출처 표기 방법 (ai-audio) [검색어: 타입캐스트 무료] → typecast-free.md (발행일 2026-12-04)
