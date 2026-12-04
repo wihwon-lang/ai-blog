@@ -73,3 +73,4 @@
 - [x] 감마 AI 무료 — 400크레딧으로 PPT 몇 개 만들 수 있나 (ai-automation) [검색어: 감마 ai 무료] → gamma-ai-free.md (발행일 2026-12-02)
 - [x] 나노바나나 무료 횟수 — 하루 몇 장인지, 한도 확인과 초기화 시간 (ai-image) [검색어: 나노바나나 무료 횟수] → nano-banana-free-limit.md (발행일 2026-12-03)
 - [x] 타입캐스트 무료 — 3,000크레딧으로 되는 것과 출처 표기 방법 (ai-audio) [검색어: 타입캐스트 무료] → typecast-free.md (발행일 2026-12-04)
+- [x] 클링 AI 가격 — 요금제별 크레딧과 환불·구독 취소 방법 (ai-video) [검색어: 클링 ai 가격] → kling-ai-pricing.md (발행일 2026-12-05)
