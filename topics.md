@@ -76,3 +76,4 @@
 - [x] 클링 AI 가격 — 요금제별 크레딧과 환불·구독 취소 방법 (ai-video) [검색어: 클링 ai 가격] → kling-ai-pricing.md (발행일 2026-12-05)
 - [x] AI 사진 복원 — 옛날 사진 무료로 되살리는 방법과 프롬프트 (ai-image) [검색어: ai 사진 복원] → ai-photo-restoration.md (발행일 2026-12-06)
 - [x] 젠스파크 요금제 — 무료·플러스·프로 가격과 크레딧, 환불 조건 (ai-automation) [검색어: 젠스파크 요금제] → genspark-pricing.md (발행일 2026-12-07)
+- [x] 일레븐랩스 가격 — 요금제별 크레딧과 몇 분 만들 수 있나, 환불 조건 (ai-audio) [검색어: 일레븐랩스 가격] → elevenlabs-pricing.md (발행일 2026-12-08)
